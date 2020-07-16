@@ -1,4 +1,14 @@
-This is in the planning state.
+> This is in the planning state.
+
+Web based Remote Desktop Client for Linux desktops
+
+Basic idea:
+
+- Any JavaScript capable browser
+- `python3`
+- `x11vcn`
+- `Browser -> http://linux:port/ -> Authentication -> Remote Desktop`
+
 
 # It's Corona Time
 
