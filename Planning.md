@@ -48,6 +48,10 @@ Hence it must be done on plain HTTP.  But it also should be encrypted.  Sigh.
 
 ## What I probably do
 
+### Leave encryption away
+
+This is probably what I do first.  Just get it running.
+
 ### Do encryption myself
 
 There are encryption libraries out there which can be used to enable an encrypted connection on top of WebSockets.
