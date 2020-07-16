@@ -23,9 +23,15 @@ The most easy thing would be:
 - The WebService also provides WebSocket
 - Client Certificate or token based authentication
 
-SSL is a problem.  Because SSL needs a certificate.  Something I cannot provide.  Self signed certs are not a solution, they are the problem.
+This way only a Web Browser is needed to access the Remote Desktop.
+
+
+## SSL problem
+
+SSL needs a certificate.  Something I cannot provide as self signed certs are not a solution, they are the problem.
 
 Hence it must be done on plain HTTP.  But it also should be encrypted.  Sigh.
+
 
 ## What I probably do
 
