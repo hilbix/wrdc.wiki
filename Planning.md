@@ -8,6 +8,9 @@ Basic idea:
 - `python3`
 - `x11vcn`
 - `Browser -> http://linux:port/ -> Authentication -> Remote Desktop`
+- Or (`12345` is just an example):
+  `ssh -L 12345:127.0.0.1:port user@linux`
+  `Browser -> http://127.0.0.1:12345/ -> Remote Desktop`
 
 
 # It's Corona Time
